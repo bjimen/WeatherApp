@@ -7,17 +7,21 @@ Displays weather information for any location within the United States.
 ## Table of Contents
 - [Overview](#overview)
 - [Demo](#demo)
+- [Tools](#tools)
 - [Development](#development)
 - [Download](#download)
 
 ## Overview
-First, it calls on the [Nominatim API](https://nominatim.org/) with the input given by the user to find the latitude and longitude of the
-given location. Then, it uses the [National Weather Service API](https://www.weather.gov/documentation/services-web-api) to retrieve weather
-information in a 2.5km area around the provided location. I used **Java** and **JavaFX** for the functionality and GUI of the app. The current
-temperature and a short description of the weather is given on a main page while more detailed information for the next 3 days is given in a
-secondary page.
+Here's how the app finds and displays data. First, it takes the location input by the user and turns it into a latitude and longitude. Then, that's used to figure out where in the forecast grid the location is in order to retrieve the weather information for that area. The data is
+then stored and displayed by the app via two pages: a main page with the current temperature and a short description and a secondary page with more detailed information for the next 3 days. The main page, of course, also allows the user to change the current location to see the weather for other places in the U.S.
 
 ## Demo
+[![WeatherApp1.0Demo](https://github.com/user-attachments/assets/ce4579a2-10c2-4f37-b3b1-db2101ff1d2a)](https://youtu.be/MaMJ9eOfYVY)
+
+## Tools
+- **[Nominatim API](https://nominatim.org/)**: used to turn user input into latitude and longitude
+- **[National Weather Service API](https://www.weather.gov/documentation/services-web-api)**: used to turn the above latitude and longitude into forecast gridpoints to access weather information
+- **Java/JavaFX**: used for the functionality and GUI of the app
 
 ## Development
 Before I started coding this project, I made a wireframe on Figma to have an idea of how I wanted the app to look:
@@ -34,6 +38,8 @@ project.
 |--------------------|
 |[Debian/Ubuntu][deb]|
 |[RedHat/Fedora][fed]|
+
+Windows/Mac downloads might be available... at some point...
 
 [deb]: https://github.com/bjimen/WeatherApp/releases/download/1.0/weatherapp_1.0_amd64.deb
 [fed]: https://github.com/bjimen/WeatherApp/releases/download/1.0/weatherapp-1.0-1.x86_64.rpm
